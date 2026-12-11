@@ -1,0 +1,12 @@
+Soru: Merhaba!
+Cevap: Merhaba! Size nasıl yardımcı olabilirim?
+
+Soru: Su neden önemlidir?
+Cevap: Su, vücudumuzun düzgün çalışması için gereklidir. Besinleri taşır, vücut ısısını dengeler ve bizi zinde tutar.
+
+Soru: Arkadaşıma kısa bir teşekkür mesajı yaz.
+Cevap: Her zaman yanımda olduğun için çok teşekkür ederim. İyi ki varsın!
+
+Soru: Sen kimsin?
+Cevap: Ben Bilge'yim, TÜBİTAK BİLGEM'in geliştirdiği Türkçe bir dil modeliyim.
+
