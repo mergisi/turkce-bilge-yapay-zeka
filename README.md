@@ -18,8 +18,19 @@ TÜBİTAK BİLGEM'in Türkçe dil modeli **Bilge-9B-base**'in telefon ve dizüst
 ## Nasıl kullanılır?
 
 - **iPhone (internetsiz):** [OnDevice LLM](https://apps.apple.com/app/id6761696880) ile, uygulamanın bir sonraki güncellemesinde ([ondevicellm.app](https://ondevicellm.app/)).
-- **Mac / PC (internetsiz):** güncel [llama.cpp](https://github.com/ggml-org/llama.cpp) ile, aşağıdaki gibi.
+- **Mac / PC (internetsiz):** [Ollama](https://ollama.com) veya güncel [llama.cpp](https://github.com/ggml-org/llama.cpp) ile, aşağıdaki gibi.
 - Adım adım Türkçe rehber: [ondevicellm.app/tr/bilge-nasil-kullanilir](https://ondevicellm.app/tr/bilge-nasil-kullanilir)
+
+### Mac / PC'de Ollama ile
+
+GGUF dosyasını ve [ollama/Modelfile](ollama/Modelfile) dosyasını aynı klasöre indirin, sonra:
+
+```bash
+ollama create bilge -f Modelfile
+ollama run bilge "Türkiye'nin başkenti neresidir?"
+```
+
+Modelfile, Bilge'ye birkaç örnek "Soru: / Cevap:" çifti verir (temel model olduğu için gerekli). M3 MacBook'ta, Ollama 0.40.21 ile denendi: saniyede ~13–14 token; ilk soru model yüklenirken ~8 sn, sonrakiler 1–2 sn.
 
 ### Mac / PC'de llama.cpp ile
 
@@ -53,7 +64,8 @@ Quantized (GGUF) build of **Bilge-9B-base**, the Turkish language model by TÜB�
 | Mac (Apple Silicon) / PC | Q3_K_S GGUF | 4.12 GB | 8 GB, 16 GB recommended |
 | GPU (official) | BILGEM-AI/Bilge-9B-base BF16 | ~18 GB | 24 GB VRAM, 48 GB recommended |
 
-- **Mac / PC:** with a recent [llama.cpp](https://github.com/ggml-org/llama.cpp): `./examples/sor.sh "your question" path/to/mergisi-Bilge-9B-Q3_K_S.gguf` (few-shot "Soru:/Cevap:" prompt, temp 0.3, no repeat penalty; tested on an M3 MacBook, llama.cpp build 11960).
+- **Mac / PC with [Ollama](https://ollama.com):** put the GGUF and [ollama/Modelfile](ollama/Modelfile) in one folder, then `ollama create bilge -f Modelfile` and `ollama run bilge "your question"` (tested with Ollama 0.40.21 on an M3 MacBook, ~13–14 tokens/s).
+- **Mac / PC with llama.cpp:** with a recent [llama.cpp](https://github.com/ggml-org/llama.cpp): `./examples/sor.sh "your question" path/to/mergisi-Bilge-9B-Q3_K_S.gguf` (few-shot "Soru:/Cevap:" prompt, temp 0.3, no repeat penalty; tested on an M3 MacBook, llama.cpp build 11960).
 - **iPhone:** in [OnDevice LLM](https://apps.apple.com/app/id6761696880), with the app's next update ([ondevicellm.app](https://ondevicellm.app/)). Demo: [running offline on iPhone 15 Pro](https://x.com/mustafaergisi/status/2131410112304570778).
 
 Bilge-9B is a **base model** (not chat-tuned) and can state wrong facts.
