@@ -17,7 +17,7 @@ TÜBİTAK BİLGEM'in Türkçe dil modeli **Bilge-9B-base**'in telefon ve dizüst
 
 ## Nasıl kullanılır?
 
-- **iPhone (internetsiz):** [OnDevice LLM](https://apps.apple.com/app/id6761696880) ile, uygulamanın bir sonraki güncellemesinde.
+- **iPhone (internetsiz):** [OnDevice LLM](https://apps.apple.com/app/id6761696880) ile, uygulamanın bir sonraki güncellemesinde ([ondevicellm.app](https://ondevicellm.app/)).
 - **Mac / PC (internetsiz):** güncel [llama.cpp](https://github.com/ggml-org/llama.cpp) ile, aşağıdaki gibi.
 - Adım adım Türkçe rehber: [ondevicellm.app/tr/bilge-nasil-kullanilir](https://ondevicellm.app/tr/bilge-nasil-kullanilir)
 
@@ -54,7 +54,7 @@ Quantized (GGUF) build of **Bilge-9B-base**, the Turkish language model by TÜB�
 | GPU (official) | BILGEM-AI/Bilge-9B-base BF16 | ~18 GB | 24 GB VRAM, 48 GB recommended |
 
 - **Mac / PC:** with a recent [llama.cpp](https://github.com/ggml-org/llama.cpp): `./examples/sor.sh "your question" path/to/mergisi-Bilge-9B-Q3_K_S.gguf` (few-shot "Soru:/Cevap:" prompt, temp 0.3, no repeat penalty; tested on an M3 MacBook, llama.cpp build 11960).
-- **iPhone:** in [OnDevice LLM](https://apps.apple.com/app/id6761696880), with the app's next update. Demo: [running offline on iPhone 15 Pro](https://x.com/mustafaergisi/status/2131410112304570778).
+- **iPhone:** in [OnDevice LLM](https://apps.apple.com/app/id6761696880), with the app's next update ([ondevicellm.app](https://ondevicellm.app/)). Demo: [running offline on iPhone 15 Pro](https://x.com/mustafaergisi/status/2131410112304570778).
 
 Bilge-9B is a **base model** (not chat-tuned) and can state wrong facts.
 
